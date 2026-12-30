@@ -1,0 +1,13 @@
+target/
+out/
+fieldcraft/
+plugins/
+topopt_results/
+studies/
+backup-before-0.75/
+__pycache__/
+*.pyc
+.pio/
+*.bak
+*.exe
+.~*

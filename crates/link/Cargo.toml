@@ -1,0 +1,15 @@
+[package]
+name = "solidcraft-analysis"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "analysis_link"
+
+[[bin]]
+name = "solidcraft-analysis"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
